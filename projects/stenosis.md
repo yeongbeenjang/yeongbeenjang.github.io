@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: project
 title: "Fluid Mechanics 2 - 2024 Spring (Revised 2025)"
 permalink: /projects/stenosis/
 ---
