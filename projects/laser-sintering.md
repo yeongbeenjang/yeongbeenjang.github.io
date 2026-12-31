@@ -10,7 +10,7 @@ permalink: /projects/laser-sintering/
 
 **Moving-laser heating of a silver nanoparticle film**
 
-*OpenFOAM · Optical Nanoprocessing Laboratory (ONL), Hanyang University · presented at the August 2026 group meeting, checks added in December 2026*
+*OpenFOAM · individual project at the Optical Nanoprocessing Laboratory (ONL), Hanyang University · August 2026, checks added in December 2026*
 
 Laser sintering joins silver nanoparticles into a conductive line without melting the whole film. Too little heat leaves the particles apart, and too much damages the line. I built a heat conduction model of a scanning laser to see how power and scan speed set the peak temperature.
 
@@ -65,7 +65,7 @@ That run changed two things at once. I separated them with a small finite-volume
 
 Latent heat removes about twice as much as the combined result suggests, because the lower conductivity hides part of it.
 
-## What I corrected since the group meeting
+## What I corrected since August
 
 | August 2026 | Now |
 |---|---|
