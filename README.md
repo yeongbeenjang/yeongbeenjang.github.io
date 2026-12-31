@@ -24,24 +24,24 @@ I am an undergraduate researcher in Mechanical Engineering at Hanyang University
 
 **Undergraduate Researcher**, Optical Nanoprocessing Laboratory, Hanyang University
 <br>*Advisor: Prof. Suk-Joon Hong*
-<br>*Aug. 2026 – Dec. 2026, Jan. 2024 – Sep. 2024*
+<br>*Jan. 2024 – Sep. 2024, Aug. 2026 – Dec. 2026*
 
 - Developed a LabVIEW-based measurement interface for bio-integrated devices
 - Fabricated and analyzed PEDOT:PSS-based samples
 
 ## Personal Projects
 
-**[Fluid Mechanics 2 - 2024 Spring (Revised 2025)](/projects/stenosis/)**
-<br>*Blood Flow Through a Stenosed Vessel · ANSYS Fluent*
-
-- Compared two constrictions at the same flow rate: peak wall shear stress rose 5.2 times and pressure drop 7.5 times
-- Rechecked the original simulation files and corrected the errors in the first report
-
 **[Cavity Flow Surrogate](https://yeongbeenjang.github.io/cavity-flow-surrogate/)**
 <br>*Python, neural network · 2026 · [code](https://github.com/yeongbeenjang/cavity-flow-surrogate)*
 
 - Trained a small network on 40 CFD cases and tested it on 10 held-out cases, running live in the browser
 - Showed where it fails: velocity error grows from about 0.02 at Re 300 to 0.14-0.19 at Re 1000
+
+**[Fluid Mechanics 2 - 2024 Spring (Revised 2025)](/projects/stenosis/)**
+<br>*Blood Flow Through a Stenosed Vessel · ANSYS Fluent*
+
+- Compared two constrictions at the same flow rate: peak wall shear stress rose 5.2 times and pressure drop 7.5 times
+- Rechecked the original simulation files and corrected the errors in the first report
 
 ## Contact
 
