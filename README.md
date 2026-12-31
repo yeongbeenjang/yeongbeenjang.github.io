@@ -32,6 +32,12 @@ I am an undergraduate researcher in Mechanical Engineering at Hanyang University
 
 ## Personal Projects
 
+**[Methods for Design Practice - 2026 Fall](/projects/chip-cooling/)**
+<br>*Overheating of a Warped, Water-Cooled Chip · Python, neural network*
+
+- Built a finite-volume solver and a fast surrogate that flags chip designs above 105 °C
+- Traced why the first model missed 50 of 69 overheating designs and cut that to 2 on held-out tests
+
 **[Cavity Flow Surrogate - 2026 Fall](https://yeongbeenjang.github.io/cavity-flow-surrogate/)**
 <br>*Python, neural network · [code](https://github.com/yeongbeenjang/cavity-flow-surrogate)*
 
