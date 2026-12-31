@@ -45,6 +45,7 @@ I am an undergraduate researcher in Mechanical Engineering at Hanyang University
 
 - Trained a small network on 40 CFD cases and tested it on 10 held-out cases, running live in the browser
 - Showed where it fails: velocity error grows from about 0.02 at Re 300 to 0.14-0.19 at Re 1000
+- Checked the training CFD on finer grids: at Re 300 its grid error is larger than the network's own error
 
 **[Stenosed Vessel Flow - 2024 Spring (Revised 2025)](/projects/stenosis/)**
 <br>Course: Fluid Mechanics 2
