@@ -23,20 +23,28 @@ I am an undergraduate researcher in Mechanical Engineering at Hanyang University
 ## Research Experience
 
 **Undergraduate Researcher**, Optical Nanoprocessing Laboratory, Hanyang University
-<br>*Advisor: Prof. Suk-Joon Hong · Jan. 2024 – Sep. 2024, Aug. 2026 - Present*
+<br>*Advisor: Prof. Suk-Joon Hong · Jan. 2024 – Sep. 2024, Aug. 2026 - Dec. 2026*
 
 - Developed a LabVIEW-based measurement interface for bio-integrated devices
 - Fabricated and analyzed PEDOT:PSS-based samples
 
 ## Personal Projects
 
-**Vena Contracta Flow Analysis in Blood Vessels using ANSYS Fluent**
-<br>*Spring 2024 — Applied Fluid Mechanics Design course project*
+**[Blood Flow Through a Stenosed Vessel](/projects/stenosis/)**
+<br>*ANSYS Fluent · Spring 2024, revised Dec. 2026*
 
+- Compared two constrictions at the same flow rate: peak wall shear stress rose 5.2 times and pressure drop 7.5 times
+- Rechecked the original simulation files and corrected the errors in the first report
+
+**[Cavity Flow Surrogate](https://yeongbeenjang.github.io/cavity-flow-surrogate/)**
+<br>*Python, neural network · 2026 · [code](https://github.com/yeongbeenjang/cavity-flow-surrogate)*
+
+- Trained a small network on 40 CFD cases and tested it on 10 held-out cases, running live in the browser
+- Showed where it fails: velocity error grows from about 0.02 at Re 300 to 0.14-0.19 at Re 1000
 
 ## Contact
 
 Feel free to reach out via email if you'd like to discuss research collaboration or graduate study opportunities.
 
 ---
-*Last updated: 2026.08*
+*Last updated: 2026.12*
