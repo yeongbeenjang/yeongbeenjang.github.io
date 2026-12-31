@@ -28,6 +28,7 @@ I am an undergraduate researcher in Mechanical Engineering at Hanyang University
 
 - Developed a LabVIEW-based measurement interface for bio-integrated devices
 - Fabricated and analyzed PEDOT:PSS-based samples
+- Modelled laser heating of silver nanoparticle films in OpenFOAM and checked it against an exact solution: **[Laser Sintering Heat Model - 2026 Summer](/projects/laser-sintering/)**
 
 ## Personal Projects
 
