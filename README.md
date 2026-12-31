@@ -24,7 +24,7 @@ I am an undergraduate researcher in Mechanical Engineering at Hanyang University
 
 **Undergraduate Researcher**, Optical Nanoprocessing Laboratory, Hanyang University
 <br>*Advisor: Prof. Suk-Joon Hong*
-<br>*Jan. 2024 – Sep. 2024, Aug. 2026 – Dec. 2026*
+<br>*Aug. 2026 – Dec. 2026, Jan. 2024 – Sep. 2024*
 
 - Developed a LabVIEW-based measurement interface for bio-integrated devices
 - Fabricated and analyzed PEDOT:PSS-based samples
