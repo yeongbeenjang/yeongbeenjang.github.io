@@ -47,6 +47,13 @@ I am an undergraduate researcher in Mechanical Engineering at Hanyang University
 - Showed where it fails: velocity error grows from about 0.02 at Re 300 to 0.14-0.19 at Re 1000
 - Checked the training CFD on finer grids: at Re 300 its grid error is larger than the network's own error
 
+**[W/Cu Thermal Expansion Mismatch - 2026 Fall](/projects/wcu-joint/)**
+<br>Course: Mechanical Fusion Fabrication Process Design
+<br>*Term report and class talk · page in Korean*
+
+- Showed by hand calculation that the copper layer in a fusion divertor joint yields during manufacturing, at about 9.5 times its elastic strain limit
+- Proposed copper sintering at 280 °C, which would cut the mismatch strain by about 40%, and set out its limits and the tests it needs
+
 **[Stenosed Vessel Flow - 2024 Spring (Revised 2025)](/projects/stenosis/)**
 <br>Course: Fluid Mechanics 2
 <br>*ANSYS Fluent*
