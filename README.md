@@ -31,8 +31,8 @@ I am an undergraduate researcher in Mechanical Engineering at Hanyang University
 
 ## Personal Projects
 
-**[Cavity Flow Surrogate](https://yeongbeenjang.github.io/cavity-flow-surrogate/)**
-<br>*Python, neural network · 2026 · [code](https://github.com/yeongbeenjang/cavity-flow-surrogate)*
+**[Cavity Flow Surrogate - 2026 Fall](https://yeongbeenjang.github.io/cavity-flow-surrogate/)**
+<br>*Python, neural network · [code](https://github.com/yeongbeenjang/cavity-flow-surrogate)*
 
 - Trained a small network on 40 CFD cases and tested it on 10 held-out cases, running live in the browser
 - Showed where it fails: velocity error grows from about 0.02 at Re 300 to 0.14-0.19 at Re 1000
