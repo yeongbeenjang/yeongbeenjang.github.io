@@ -1,22 +1,23 @@
 ---
 layout: project
-title: "Methods for Design Practice - 2026 Fall"
+title: "Warped Chip Cooling - 2026 Fall"
 permalink: /projects/chip-cooling/
 ---
 
 [← Back to home](/)
 
-# Methods for Design Practice - 2026 Fall
+# Warped Chip Cooling - 2026 Fall
 
 **Finding overheating in a warped, water-cooled chip with a fast surrogate**
 
-*Python, finite volume, neural network · individual extension project, December 2026*
+Course: Methods for Design Practice (self-initiated extension)<br>
+*Python, finite volume, neural network · individual project, December 2026*
 
 The course covers surrogate-based design: replace a slow simulation with a fast model, then use it to make design decisions. I chose the cooling of a warped chip as my own problem and asked one question: **can a fast model tell a safe design from one that overheats?**
 
 A warped chip leaves an uneven layer of thermal interface material (TIM) under its cold plate. If a hotspot sits where that layer is thick, the junction can pass its temperature limit while the average still looks fine. I therefore judged the model on the overheating it fails to flag.
 
-On 700 test designs the final model missed **2 of 69 overheating designs**, and none with a 0.5 K safety margin. My first model missed 50. One temperature map takes 7 ms instead of 0.45 s.
+On 700 test designs the final model missed **2 of 69 overheating designs**, and none with a 0.5 K safety margin. My first model missed 50. One temperature map takes 7 ms instead of 0.45 s, which made a scan of 16,000 cooling designs practical.
 
 *The topic grew out of a team project in the same course. The solver, data and models here are new and share no code with it.*
 
@@ -68,14 +69,32 @@ I also added 800 training designs near the limit, because only about 3% of the o
 
 The margins come from validation data and cover 99% of the underpredictions there. A margin lowers the risk of a miss but does not remove it. I set the models and margins before opening the test sets.
 
+## Using it: how much water flow is enough?
+
+I gave 400 chips the strongest hotspot in the range, 300 W/cm², with random warp, tilt and hotspot position. The final model then scanned ten flow rates and four TIM conductivities. That is 16,000 temperature maps, about 2 minutes of computing on one core instead of about 2 hours with the solver.
+
+![Share of chips rejected and pumping power against water flow](/assets/chip/flow.png)
+*Left: chips whose predicted peak passes the limit minus the margin. Right: ideal pumping power for the channels alone.*
+
+| TIM conductivity | Rejected at 1 L/min (0.29 W) | Rejected at 2 L/min (1.17 W) | Lowest scanned flow with at most 5% rejected |
+|---|---|---|---|
+| 2 W/m·K | 99% | 73% | none up to 2 L/min |
+| 2.5 W/m·K | 22% | 10% | none up to 2 L/min |
+| 3 W/m·K | 3.5% | 0.5% | 1 L/min |
+| 4 W/m·K | 0% | 0% | 0.5 L/min (0.07 W) |
+
+**A better TIM does more than a bigger pump.** Doubling the flow from 1 to 2 L/min takes four times the pumping power and lowers the peak by about 2.8 K. Raising the TIM conductivity from 2.5 to 3 W/m·K at 1 L/min lowers it by about 4.9 K. The entrance effect narrows this gap (see Limits).
+
+**Check with the solver.** For 80 chips that flow can save, the model proposed the lowest safe flow. The solver confirmed 79 of them. The last one passed the limit by 0.2 K. The proposed flow was typically 5 to 8% above the true minimum, which is the price of the margin.
+
 ## Limits
 
 - Everything is compared with my own solver. There is no experiment.
 - The model is valid only inside the ranges above, with one hotspot of fixed width.
-- The heat transfer coefficient assumes fully developed laminar flow. It ignores the entrance region, which should make the predicted temperatures slightly high.
-- Contact resistance and heat spreading in the cold plate base are not included.
+- The heat transfer coefficient assumes fully developed laminar flow, but the thermal entrance region covers most of the channel at these flow rates. With a textbook entrance estimate the median peak at 1 L/min falls by 2.6 K, and doubling the flow lowers it by 4.1 K instead of 2.7 K (24 chips). The better TIM still does more, but by a smaller gap.
+- Contact resistance and heat spreading in the cold plate base are not included. Pumping power leaves out manifolds, tubing and pump efficiency.
 
 ## Next steps
 
-1. Find the lowest water flow that keeps a warped chip below the limit, and its pumping power.
+1. Put the entrance region into the solver and retrain, so the flow study no longer needs that correction.
 2. Test designs with more than one hotspot.

@@ -32,11 +32,13 @@ I am an undergraduate researcher in Mechanical Engineering at Hanyang University
 
 ## Personal Projects
 
-**[Methods for Design Practice - 2026 Fall](/projects/chip-cooling/)**
-<br>*Overheating of a Warped, Water-Cooled Chip · Python, neural network*
+**[Warped Chip Cooling - 2026 Fall](/projects/chip-cooling/)**
+<br>Course: Methods for Design Practice (self-initiated extension)
+<br>*Python, neural network*
 
 - Built a finite-volume solver and a fast surrogate that flags chip designs above 105 °C
 - Traced why the first model missed 50 of 69 overheating designs and cut that to 2 on held-out tests
+- Scanned 16,000 designs for the lowest safe water flow: a better thermal interface helped more than doubling the flow
 
 **[Cavity Flow Surrogate - 2026 Fall](https://yeongbeenjang.github.io/cavity-flow-surrogate/)**
 <br>*Python, neural network · [code](https://github.com/yeongbeenjang/cavity-flow-surrogate)*
@@ -44,8 +46,9 @@ I am an undergraduate researcher in Mechanical Engineering at Hanyang University
 - Trained a small network on 40 CFD cases and tested it on 10 held-out cases, running live in the browser
 - Showed where it fails: velocity error grows from about 0.02 at Re 300 to 0.14-0.19 at Re 1000
 
-**[Fluid Mechanics 2 - 2024 Spring (Revised 2025)](/projects/stenosis/)**
-<br>*Blood Flow Through a Stenosed Vessel · ANSYS Fluent*
+**[Stenosed Vessel Flow - 2024 Spring (Revised 2025)](/projects/stenosis/)**
+<br>Course: Fluid Mechanics 2
+<br>*ANSYS Fluent*
 
 - Compared two constrictions at the same flow rate: peak wall shear stress rose 5.2 times and pressure drop 7.5 times
 - Rechecked the original simulation files and corrected the errors in the first report

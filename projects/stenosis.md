@@ -1,15 +1,16 @@
 ---
 layout: project
-title: "Fluid Mechanics 2 - 2024 Spring (Revised 2025)"
+title: "Stenosed Vessel Flow - 2024 Spring (Revised 2025)"
 permalink: /projects/stenosis/
 ---
 
 [← Back to home](/)
 
-# Fluid Mechanics 2 - 2024 Spring (Revised 2025)
+# Stenosed Vessel Flow - 2024 Spring (Revised 2025)
 
-**Blood Flow Through a Stenosed Vessel**
+**How a tighter constriction raises wall shear stress and pressure loss**
 
+Course: Fluid Mechanics 2<br>
 *ANSYS Fluent 2024 R1 (Student) · individual project*
 
 How much do wall shear stress and pressure loss rise when a narrowing gets tighter at the same flow rate? I compared two idealised, aorta-sized vessels that differ only in the constriction.
