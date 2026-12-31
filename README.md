@@ -30,8 +30,8 @@ I am an undergraduate researcher in Mechanical Engineering at Hanyang University
 
 ## Personal Projects
 
-**[Blood Flow Through a Stenosed Vessel](/projects/stenosis/)**
-<br>*ANSYS Fluent · Spring 2024, revised Dec. 2026*
+**[Fluid Mechanics 2 - 2024 Spring (Revised 2025)](/projects/stenosis/)**
+<br>*Blood Flow Through a Stenosed Vessel · ANSYS Fluent*
 
 - Compared two constrictions at the same flow rate: peak wall shear stress rose 5.2 times and pressure drop 7.5 times
 - Rechecked the original simulation files and corrected the errors in the first report
