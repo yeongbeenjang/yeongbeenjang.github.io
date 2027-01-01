@@ -33,14 +33,14 @@ Course: Mechanical Fusion Fabrication Process Design (기계융합제조공정�
 </style>
 
 <div class="slides">
-<figure><a href="/assets/wcu/slide-01.png" target="_blank"><img src="/assets/wcu/slide-01.png" alt="1쪽: 표지" loading="lazy"></a><figcaption>표지</figcaption></figure>
-<figure><a href="/assets/wcu/slide-05.png" target="_blank"><img src="/assets/wcu/slide-05.png" alt="5쪽: W와 Cu를 접합하는 이유와 재료 물성" loading="lazy"></a><figcaption>W와 Cu를 접합하는 이유와 재료 물성</figcaption></figure>
-<figure><a href="/assets/wcu/slide-09.png" target="_blank"><img src="/assets/wcu/slide-09.png" alt="9쪽: 원인 ①: 접합 구속에 따른 잔류응력" loading="lazy"></a><figcaption>원인 ①: 접합 구속에 따른 잔류응력</figcaption></figure>
-<figure><a href="/assets/wcu/slide-10.png" target="_blank"><img src="/assets/wcu/slide-10.png" alt="10쪽: 열팽창 불일치 0.52%와 무산소동의 탄성 한계" loading="lazy"></a><figcaption>열팽창 불일치 0.52%와 무산소동의 탄성 한계</figcaption></figure>
-<figure><a href="/assets/wcu/slide-12.png" target="_blank"><img src="/assets/wcu/slide-12.png" alt="12쪽: 기존 접합 공정과 CuCrZr 시효 온도" loading="lazy"></a><figcaption>기존 접합 공정과 CuCrZr 시효 온도</figcaption></figure>
-<figure><a href="/assets/wcu/slide-17.png" target="_blank"><img src="/assets/wcu/slide-17.png" alt="17쪽: 저온 구리 소결의 기대 효과" loading="lazy"></a><figcaption>저온 구리 소결의 기대 효과</figcaption></figure>
-<figure><a href="/assets/wcu/slide-18.png" target="_blank"><img src="/assets/wcu/slide-18.png" alt="18쪽: 한계와 향후 검증 과제" loading="lazy"></a><figcaption>한계와 향후 검증 과제</figcaption></figure>
-<figure><a href="/assets/wcu/slide-19.png" target="_blank"><img src="/assets/wcu/slide-19.png" alt="19쪽: 참고문헌" loading="lazy"></a><figcaption>참고문헌</figcaption></figure>
+<figure><a href="/assets/wcu/slide-01.png" target="_blank"><img src="/assets/wcu/slide-01.png" alt="Slide 1, Title" loading="lazy"></a><figcaption>Title</figcaption></figure>
+<figure><a href="/assets/wcu/slide-05.png" target="_blank"><img src="/assets/wcu/slide-05.png" alt="Slide 5, 01. Background: Why join W and Cu?" loading="lazy"></a><figcaption>01. Background: Why join W and Cu?</figcaption></figure>
+<figure><a href="/assets/wcu/slide-09.png" target="_blank"><img src="/assets/wcu/slide-09.png" alt="Slide 9, 02. Failure Mechanism: Cause ① Manufacturing" loading="lazy"></a><figcaption>02. Failure Mechanism: Cause ① Manufacturing</figcaption></figure>
+<figure><a href="/assets/wcu/slide-10.png" target="_blank"><img src="/assets/wcu/slide-10.png" alt="Slide 10, 02. Failure Mechanism: Cause ① Thermal Mismatch Strain" loading="lazy"></a><figcaption>02. Failure Mechanism: Cause ① Thermal Mismatch Strain</figcaption></figure>
+<figure><a href="/assets/wcu/slide-12.png" target="_blank"><img src="/assets/wcu/slide-12.png" alt="Slide 12, 03. Solutions: Joining process" loading="lazy"></a><figcaption>03. Solutions: Joining process</figcaption></figure>
+<figure><a href="/assets/wcu/slide-17.png" target="_blank"><img src="/assets/wcu/slide-17.png" alt="Slide 17, 04. Proposal: Expected effect" loading="lazy"></a><figcaption>04. Proposal: Expected effect</figcaption></figure>
+<figure><a href="/assets/wcu/slide-18.png" target="_blank"><img src="/assets/wcu/slide-18.png" alt="Slide 18, 04. Proposal: Limitation &amp; Next Step" loading="lazy"></a><figcaption>04. Proposal: Limitation &amp; Next Step</figcaption></figure>
+<figure><a href="/assets/wcu/slide-19.png" target="_blank"><img src="/assets/wcu/slide-19.png" alt="Slide 19, Appendix: References" loading="lazy"></a><figcaption>Appendix: References</figcaption></figure>
 </div>
 
 **발표 후 추가한 검토 (2026년 12월)**
