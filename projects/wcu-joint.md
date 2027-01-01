@@ -23,8 +23,6 @@ In English: a term report and class talk on the thermal expansion mismatch betwe
 
 ## 발표 자료
 
-전체 19쪽에서 논문 그림을 옮겨 쓴 쪽은 빼고 골랐다. 누르면 크게 볼 수 있다.
-
 <style>
 .slides { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px 16px; margin: 0 0 24px; }
 .slides figure { margin: 0; }
