@@ -43,5 +43,4 @@ In English: a term report and class talk on the thermal expansion mismatch betwe
 
 **발표 후 추가한 검토 (2026년 12월)**
 
-- 40% 감소는 W/Cu 접합 자체를 280 °C에서 할 때만 성립한다. 무산소동을 텅스텐 구멍에 먼저 주조하는 공정이라면 그때 생긴 불일치는 그대로 남는다.
-- 휠 수 있는 구조에서는 같은 불일치가 휨으로 나타난다. 휜 칩의 냉각은 [Warped Chip Cooling](/projects/chip-cooling/)에서 따로 다뤘다.
+40% 감소는 W/Cu 접합 자체를 280 °C에서 할 때만 성립한다. 무산소동을 텅스텐 구멍에 먼저 주조하는 공정이라면 그때 생긴 불일치는 그대로 남는다.
