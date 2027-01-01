@@ -11,7 +11,7 @@ permalink: /projects/chip-cooling/
 **Finding overheating in a warped, water-cooled chip with a fast surrogate**
 
 Course: Methods for Design Practice (self-initiated extension)<br>
-*Python, finite volume, neural network · individual project, December 2026*
+Python, finite volume, neural network · individual project, December 2026
 
 The course covers surrogate-based design: replace a slow simulation with a fast model, then use it to make design decisions. I chose the cooling of a warped chip as my own problem and asked one question: **can a fast model tell a safe design from one that overheats?**
 
@@ -19,10 +19,10 @@ A warped chip leaves an uneven layer of thermal interface material (TIM) under i
 
 On 700 test designs the final model missed **2 of 69 overheating designs**, and none with a 0.5 K safety margin. My first model missed 50. One temperature map takes 7 ms instead of 0.45 s, which made a scan of 16,000 cooling designs practical.
 
-*The topic grew out of a team project in the same course. The solver, data and models here are new and share no code with it.*
+The topic grew out of a team project in the same course. The solver, data and models here are new and share no code with it.
 
 ![TIM thickness and three temperature maps of one overheating design](/assets/chip/example.png)
-*The test design that the first model missed by the most. The solver gives a peak of 113.3 °C. The first model predicts 100.7 °C and calls it safe, the final model predicts 113.4 °C.*
+The test design that the first model missed by the most. The solver gives a peak of 113.3 °C. The first model predicts 100.7 °C and calls it safe, the final model predicts 113.4 °C.
 
 ## Setup
 
@@ -65,7 +65,7 @@ I also added 800 training designs near the limit, because only about 3% of the o
 | Safe designs rejected with that margin | 88 of 631 | 5 of 631 |
 
 ![Predicted against solved peak temperature for both models](/assets/chip/parity.png)
-*Each dot is one test design. Dots in the lower right box overheat in the solver but look safe to the model.*
+Each dot is one test design. Dots in the lower right box overheat in the solver but look safe to the model.
 
 The margins come from validation data and cover 99% of the underpredictions there. A margin lowers the risk of a miss but does not remove it. I set the models and margins before opening the test sets.
 
@@ -74,7 +74,7 @@ The margins come from validation data and cover 99% of the underpredictions ther
 I gave 400 chips the strongest hotspot in the range, 300 W/cm², with random warp, tilt and hotspot position. The final model then scanned ten flow rates and four TIM conductivities. That is 16,000 temperature maps, about 2 minutes of computing on one core instead of about 2 hours with the solver.
 
 ![Share of chips rejected and pumping power against water flow](/assets/chip/flow.png)
-*Left: chips whose predicted peak passes the limit minus the margin. Right: ideal pumping power for the channels alone.*
+Left: chips whose predicted peak passes the limit minus the margin. Right: ideal pumping power for the channels alone.
 
 | TIM conductivity | Rejected at 1 L/min (0.29 W) | Rejected at 2 L/min (1.17 W) | Lowest scanned flow with at most 5% rejected |
 |---|---|---|---|

@@ -10,14 +10,14 @@ permalink: /projects/laser-sintering/
 
 **Moving-laser heating of a silver nanoparticle film**
 
-*OpenFOAM · individual project at the Optical Nanoprocessing Laboratory (ONL), Hanyang University · presented at the August 2026 group meeting, checks added in December 2026*
+OpenFOAM · individual project at the Optical Nanoprocessing Laboratory (ONL), Hanyang University · presented at the August 2026 group meeting, checks added in December 2026
 
 Laser sintering joins silver nanoparticles into a conductive line without melting the whole film. Too little heat leaves the particles apart, and too much damages the line. I built a heat conduction model of a scanning laser to see how power and scan speed set the peak temperature.
 
 At 55 mW, raising the scan speed from 100 to 1000 mm/s lowered the **peak temperature from 555 K to 393 K**. The six constant-property runs agree with an exact solution of the same problem to **within 2 K at the peak**.
 
 ![Centreline temperature at three scan speeds](/assets/laser/speed.png)
-*Centreline temperature at the end of the scan, 55 mW. The laser moves to the right and stops at x = 250 µm. OpenFOAM values were read off my original plots.*
+Centreline temperature at the end of the scan, 55 mW. The laser moves to the right and stops at x = 250 µm. OpenFOAM values were read off my original plots.
 
 ## Setup
 
@@ -48,7 +48,7 @@ At 55 mW, raising the scan speed from 100 to 1000 mm/s lowered the **peak temper
 **Power scales the temperature rise directly.** The rise is 4.67 K per mW at 100 mm/s. With constant properties the equation is linear, so this is expected.
 
 ![Centreline temperature at three laser powers](/assets/laser/power.png)
-*Three powers at 100 mm/s. The 573 K line is a sintering threshold taken from the literature range for silver nanoparticles.*
+Three powers at 100 mm/s. The 573 K line is a sintering threshold taken from the literature range for silver nanoparticles.
 
 ## Adding melting
 

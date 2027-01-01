@@ -11,14 +11,14 @@ permalink: /projects/stenosis/
 **How a tighter constriction raises wall shear stress and pressure loss**
 
 Course: Fluid Mechanics 2<br>
-*ANSYS Fluent 2024 R1 (Student) · individual project*
+ANSYS Fluent 2024 R1 (Student) · individual project
 
 How much do wall shear stress and pressure loss rise when a narrowing gets tighter at the same flow rate? I compared two idealised, aorta-sized vessels that differ only in the constriction.
 
 At the same flow rate, reducing the throat from 10 mm to 6 mm raised **peak wall shear stress 5.2 times** and the **inlet-to-outlet pressure drop 7.5 times**.
 
 ![Axial velocity on the mid-plane of both vessels](/assets/stenosis/velocity.png)
-*Axial velocity on the mid-plane. Orange lines mark zero axial velocity; the fluid between them and the wall flows backwards. The two colour scales differ.*
+Axial velocity on the mid-plane. Orange lines mark zero axial velocity; the fluid between them and the wall flows backwards. The two colour scales differ.
 
 ## Setup
 
@@ -46,7 +46,7 @@ With the high-shear viscosity μ∞, the Reynolds number is about 610 at the inl
 | Pressure drop, inlet to throat (Pa) | 121 | 902 | 7.5 |
 
 ![Wall shear stress and pressure along the vessel](/assets/stenosis/profiles.png)
-*Circumferential average of wall shear stress, and section-averaged static pressure.*
+Circumferential average of wall shear stress, and section-averaged static pressure.
 
 **Shear peaks before the narrowest point.** The maximum lies 5 to 8 mm upstream of the throat. The flow is still accelerating there, which keeps the near-wall layer thin. The fully developed pipe formula 8μV/D gives only 1.1 Pa (A) and 5.3 Pa (B) at the throat, less than a third of the computed peaks. It does not apply to this flow.
 
@@ -79,7 +79,7 @@ I re-read the original case and data files and recomputed every number on this p
 | High velocity at the outlet centre is the laminar pipe profile | It is the jet from the throat, with reversed flow around it |
 
 ![Inlet velocity as run and as likely intended](/assets/stenosis/inlet.png)
-*Inlet velocity as run, and with the time offset added instead of multiplied.*
+Inlet velocity as run, and with the time offset added instead of multiplied.
 
 These results therefore describe a low, constant inflow. They do not represent peak systole.
 
