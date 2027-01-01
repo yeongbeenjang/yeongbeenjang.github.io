@@ -16,94 +16,36 @@ Course: Mechanical Fusion Fabrication Process Design (기계융합제조공정�
 
 *In English: a term report and class talk on the thermal expansion mismatch between tungsten and copper in fusion divertor monoblocks. A hand calculation shows that the copper interlayer yields during manufacturing, before any plasma load. I proposed low-temperature copper sintering to reduce the mismatch strain and listed what would have to be tested.*
 
-KSTAR 중앙 다이버터의 브레이징 텅스텐 블록이 고열유속 운전에서 심각하게 손상된 사례 [7]를 접하며 이 주제에 관심을 갖게 되었다. 열전달 수업에서 배운 열 배출 측면에서 이 문제를 바라보았는데, 방열을 위해 택한 구리가 오히려 접합 문제의 원인이 된다는 점이 흥미로웠다. 냉각 설계도 결국 제조가 가능해야 의미가 있으므로 제조 측면에서 이 문제를 살펴보았다.
+방열을 위해 택한 구리가 오히려 접합 문제의 원인이 된다는 점이 흥미로웠다. 냉각 설계도 결국 제조가 가능해야 의미가 있으므로 제조 측면에서 이 문제를 살펴보았다.
 
-열팽창 불일치로 생기는 변형률은 **약 0.52%로, 무산소동 중간층이 탄성 영역에서 견딜 수 있는 변형률의 약 9.5배**이다. 중간층은 제조가 끝난 시점에 이미 소성변형을 겪은 상태이다.
+- 열팽창 불일치 변형률은 **약 0.52%로, 무산소동 탄성 한계의 약 9.5배**이다. 중간층은 제조가 끝난 시점에 이미 소성변형을 겪은 상태이다.
+- 280 °C 저온 구리 소결 접합을 제안하였다. 변형률 불일치는 0.32%로 약 40% 작아진다 (본인 계산).
 
-*문헌 조사와 손계산으로 작성한 보고서이며, 실험이나 유한요소해석은 하지 않았다.*
+## 발표 자료
 
-![세 가지 구속 조건에서 텅스텐과 구리의 수축](/assets/wcu/constraint.png)
-*접합 후 냉각될 때의 수축 (변형은 과장해서 그림). 바이메탈은 자유로운 굽힘 변형으로 수축 불일치를 완화하지만, 모노블록은 원통형 접합 구조여서 굽힘 변형이 제한된다.*
+*전체 19쪽에서 논문 그림을 옮겨 쓴 쪽은 빼고 골랐다. 누르면 크게 볼 수 있다.*
 
-## 이종재료 접합이 필요한 이유
+<style>
+.slides { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px 16px; margin: 0 0 24px; }
+.slides figure { margin: 0; }
+.slides img { width: 100%; border: 1px solid #d8d8d8; border-radius: 4px; box-sizing: border-box; }
+.slides figcaption { margin-top: 6px; font-size: 13px; line-height: 1.4; }
+</style>
 
-고온 환경에 노출되는 부품은 서로 상충하는 두 가지 요구 조건을 동시에 만족해야 한다. 열을 직접 받는 부위는 고온에서 녹거나 손상되지 않아야 하고, 직접 받지 않는 부위는 전달된 열을 빠르게 배출할 수 있어야 한다. 두 조건을 모두 충족하는 단일 재료는 드물다. 텅스텐은 금속 중 융점이 가장 높지만 열전도도는 구리의 절반 수준에 불과하다. 따라서 서로 다른 특성을 지닌 재료를 접합하여 기능을 분담한다.
+<div class="slides">
+<figure><a href="/assets/wcu/slide-01.png" target="_blank"><img src="/assets/wcu/slide-01.png" alt="1쪽: 표지" loading="lazy"></a><figcaption>표지</figcaption></figure>
+<figure><a href="/assets/wcu/slide-05.png" target="_blank"><img src="/assets/wcu/slide-05.png" alt="5쪽: W와 Cu를 접합하는 이유와 재료 물성" loading="lazy"></a><figcaption>W와 Cu를 접합하는 이유와 재료 물성</figcaption></figure>
+<figure><a href="/assets/wcu/slide-09.png" target="_blank"><img src="/assets/wcu/slide-09.png" alt="9쪽: 원인 ①: 접합 구속에 따른 잔류응력" loading="lazy"></a><figcaption>원인 ①: 접합 구속에 따른 잔류응력</figcaption></figure>
+<figure><a href="/assets/wcu/slide-10.png" target="_blank"><img src="/assets/wcu/slide-10.png" alt="10쪽: 열팽창 불일치 0.52%와 무산소동의 탄성 한계" loading="lazy"></a><figcaption>열팽창 불일치 0.52%와 무산소동의 탄성 한계</figcaption></figure>
+<figure><a href="/assets/wcu/slide-12.png" target="_blank"><img src="/assets/wcu/slide-12.png" alt="12쪽: 기존 접합 공정과 CuCrZr 시효 온도" loading="lazy"></a><figcaption>기존 접합 공정과 CuCrZr 시효 온도</figcaption></figure>
+<figure><a href="/assets/wcu/slide-17.png" target="_blank"><img src="/assets/wcu/slide-17.png" alt="17쪽: 저온 구리 소결의 기대 효과" loading="lazy"></a><figcaption>저온 구리 소결의 기대 효과</figcaption></figure>
+<figure><a href="/assets/wcu/slide-18.png" target="_blank"><img src="/assets/wcu/slide-18.png" alt="18쪽: 한계와 향후 검증 과제" loading="lazy"></a><figcaption>한계와 향후 검증 과제</figcaption></figure>
+<figure><a href="/assets/wcu/slide-19.png" target="_blank"><img src="/assets/wcu/slide-19.png" alt="19쪽: 참고문헌" loading="lazy"></a><figcaption>참고문헌</figcaption></figure>
+</div>
 
-ITER 다이버터는 정상 운전 시 약 10 MW/m², 느린 과도 상태 시 약 20 MW/m²에 달하는 고열유속을 견디도록 설계되었다. 플라즈마 대면재로는 텅스텐 블록을 배치하고, 블록 중앙의 구멍에는 무산소동 중간층과 CuCrZr 합금 냉각관을 차례로 접합한다.
-
-| 재료 (20 °C) | 열팽창계수 (10⁻⁶/K) | 탄성계수 (GPa) | 항복강도 (MPa) | 열전도도 (W/m·K) |
-|---|---|---|---|---|
-| 텅스텐 | 4.5 | 398 | 1360 | 173 |
-| 무산소동 | 16.7 | 125 | 69 | 403 |
-| CuCrZr 냉각관 | 16.7 | 128 | 293 | 326 |
-
-텅스텐의 열팽창계수는 구리의 약 4분의 1이다. 무산소동 중간층과 CuCrZr 냉각관은 열팽창계수가 동일하므로 열팽창 불일치는 W/Cu 접합 계면 한 곳에 집중된다.
-
-전력 반도체 모듈에 쓰는 구리-세라믹 직접접합(DBC) 기판에서도 유사한 문제가 나타난다. −55~150 °C 열사이클 시험에서는 구리-세라믹 계면 인근에서 시작된 균열이 세라믹 내부로 꺾여 들어간 뒤 계면과 평행하게 전파되어 최종 파손에 이른다 [2].
-
-## 원인 ①: 제조 단계의 열팽창 차이
-
-온도가 변하면 접합된 두 금속은 각자의 열팽창계수만큼 늘어나거나 줄어들려고 한다. 그러나 서로 붙어 있어 어느 쪽도 원하는 만큼 변형하지 못하므로 계면에 큰 응력이 생긴다. 외부 구속이 없는 바이메탈 구조에서는 이 응력이 휨 변형을 일으키지만, 휠 수 없도록 구속된 접합부에서는 내부에 잔류응력으로 축적된다.
-
-마지막 시효 열처리 온도인 450 °C에서 그 전까지의 응력이 모두 풀린다고 가정하고 [1], 상온까지 냉각되는 동안의 열팽창 차이를 계산하였다.
-
-- 변형률 불일치: (16.7 − 4.5) × 10⁻⁶ × (450 − 20) ≈ 0.52%
-- 무산소동의 탄성 한계: 69 MPa / 125 GPa ≈ 0.055%
-
-텅스텐과 구리가 서로 완전히 구속되어 있다고 가정했으므로 실제 값은 이보다 작겠지만, 차이가 이만큼 크므로 무산소동이 항복한다는 결론은 바뀌지 않는다.
-
-## 원인 ②: 운전 단계의 반복 열사이클 및 피로
-
-다이버터는 플라즈마 운전이 시작되고 멈출 때마다 가열과 냉각을 반복한다. 매 사이클 소성변형이 누적되면 수백 번의 사이클만으로도 파손되는 저주기 피로(LCF)가 생길 수 있다.
-
-논문의 해석에서 10 MW/m² 조건은 유의미한 소성변형을 일으키지 않았다. 반면 20 MW/m² 조건에서는 재결정화된 수열면 부근에 소성변형이 집중되었다. 해석에서 산출된 균열 개시 사이클 수는 약 86회로, ITER 설계 요건인 300회의 3분의 1에도 미치지 못한다 [1]. 제조 단계의 잔류응력 위에 이 반복 응력이 겹친다.
-
-## 기존 해결 전략과 공통 한계
-
-CuCrZr은 용체화 후 급랭하고 475 °C에서 시효하여 미세 석출물로 강도를 얻는 석출강화 합금이다. 시효 온도보다 높은 온도에 오래 노출되면 석출물이 조대화되는 과시효로 강도가 떨어지는데, ITER가 인증한 접합 공정은 모두 이보다 높은 온도에서 진행된다 [3].
-
-| 공정 [3] | 접합 조건 | CuCrZr 항복강도, 접합 전 → 후 (MPa) |
-|---|---|---|
-| HIP | 약 100 MPa, 550 °C, 6시간 | 153 (시효 전) → 197 |
-| HRP | 60 MPa, 580 °C, 2시간 | 411 → 230 |
-| 브레이징 A | 980 °C, 60분, 급랭 후 480 °C 시효 | 259 → 223 |
-| 브레이징 B | 970 °C, 45분, 급랭 후 480 °C 시효 | 421 → 216 |
-
-중간층에도 한계가 있다. 1 mm 두께의 무산소동 중간층은 항복강도가 낮아 먼저 소성변형하며 불일치를 흡수하지만, 운전마다 이 소성변형이 되풀이된다. 경사기능재료(FGM) 중간층은 한 계면에 몰리던 열팽창 불일치를 두께 방향으로 나누지만, 약 25 µm로 얇아 무산소동처럼 변형을 흡수하지는 못한다 [4].
-
-기존의 해결책은 모두 이미 생긴 열팽창 불일치를 견디는 방식이다. 그 크기를 정하는 온도 차는 그대로이다.
-
-## 개선 아이디어: 저온 구리 소결 접합
-
-전력 반도체 모듈에서는 칩을 기판에 붙일 때 구리 미세 입자 페이스트를 가압·가열해 소결하는 저온 접합을 쓴다. 280 °C, 20 MPa, 8분 조건에서 기공률 약 10%, 열전도도 약 287 W/m·K의 접합층을 얻은 사례가 있다 [5]. 이 방식을 텅스텐 블록과 CuCrZr 냉각관의 접합에 적용할 것을 제안한다. 중성자 조사 시 은이 카드뮴으로 변하므로 은 소결은 쓸 수 없고 구리 소결을 써야 한다.
-
-![기준 온도에 따른 열팽창 불일치 변형률](/assets/wcu/strain.png)
-*잔류응력의 기준 온도가 280 °C로 내려가면 변형률 불일치는 0.32%로, 450 °C 기준(약 0.52%)보다 약 40% 작다 (본인 계산, 20 °C 물성 기준).*
-
-접합 온도가 시효 온도보다 낮으므로 CuCrZr 관을 미리 용체화·시효해 최대 강도 상태로 만든 뒤 접합할 수 있다. 접합 후 열처리도 필요 없어 냉각관 연화를 공정 단계에서 피할 수 있다.
-
-## 한계와 검증 방법
-
-- 불일치는 여전히 무산소동 탄성 한계의 약 6배여서 소성변형이 사라지지는 않는다.
-- 저온 접합은 제조 단계의 잔류응력을 줄일 뿐 운전 중 반복 응력은 그대로 남는다.
-- 소결층에는 약 10%의 기공이 남아 열전도도가 무산소동의 70% 수준이며(추정값) [5], 고열유속에서 계면 온도가 더 오를 수 있다.
-- 칩 접합 계면은 평면이지만 모노블록은 원통 계면이어서 20 MPa의 압력을 고르게 가하기 어렵다. HRP처럼 관 내부를 가압하는 방식을 소결과 결합해 볼 수 있다.
-- 중성자 조사 환경에서 소결 구리의 거동 자료를 찾지 못했다.
-
-검증을 위해서는 소결 접합 목업을 만들어 초음파 검사로 계면 품질을 확인하고, 10 MW/m²와 20 MW/m² 반복 가열 시험에서 HRP 목업과 수명을 비교해야 한다. 접합 전후 CuCrZr의 경도를 측정하면 연화를 피했는지도 직접 확인할 수 있다.
-
-**보고서 제출 후 추가한 검토 (2026년 12월)**
+**발표 후 추가한 검토 (2026년 12월)**
 
 - 40% 감소는 W/Cu 접합 자체를 280 °C에서 할 때만 성립한다. 무산소동을 텅스텐 구멍에 먼저 주조하는 공정이라면 그때 생긴 불일치는 그대로 남는다.
-- 줄어드는 것은 소성변형의 양이다. 단순한 탄소성 모델에서는 항복한 구리에 걸리는 응력이 거의 그대로다.
 - 휠 수 있는 구조에서는 같은 불일치가 휨으로 나타난다. 휜 칩의 냉각은 [Warped Chip Cooling](/projects/chip-cooling/)에서 따로 다뤘다.
 
-## 참고문헌
-
-1. M. Li, J.-H. You, *Fusion Eng. Des.* 101 (2015) 1-8. [doi](https://doi.org/10.1016/j.fusengdes.2015.09.008)
-2. L. Xu et al., *Eng. Fail. Anal.* 116 (2020) 104720. [doi](https://doi.org/10.1016/j.engfailanal.2020.104720)
-3. T. Hirai et al., *Fusion Eng. Des.* 125 (2017) 250-255. [doi](https://doi.org/10.1016/j.fusengdes.2017.07.009)
-4. M. Richou et al., *Fusion Eng. Des.* 124 (2017) 338-343. [doi](https://doi.org/10.1016/j.fusengdes.2017.03.087)
-5. D. Jiang et al., *J. Electron. Mater.* 54 (2025) 10449-10468. [doi](https://doi.org/10.1007/s11664-025-12360-1)
-6. 재료 물성: S. Wang et al., *Sci. Rep.* 10 (2020) 1359. [doi](https://doi.org/10.1038/s41598-020-57852-8)
-7. S. Hong, *Tungsten* 2 (2020) 72-82. [doi](https://doi.org/10.1007/s42864-020-00036-8)
+*문헌 조사와 손계산으로 한 과제이며, 실험이나 유한요소해석은 하지 않았다.*
